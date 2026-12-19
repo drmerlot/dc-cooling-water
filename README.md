@@ -1,5 +1,7 @@
 # dc-cooling-water
 
+> **Moved.** This model is now part of [waterledger](https://github.com/northlinehydrology/waterledger), in the `waterledger-models` package on PyPI. This repository is archived and no longer updated.
+
 [![tests](https://github.com/drmerlot/dc-cooling-water/actions/workflows/tests.yml/badge.svg)](https://github.com/drmerlot/dc-cooling-water/actions/workflows/tests.yml)
 
 A weather-driven model of the water a data center's cooling uses: withdrawn, consumed (evaporated) and returned,
